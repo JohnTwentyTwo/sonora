@@ -1,0 +1,33 @@
+[package]
+name = "sonora"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "sonora_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-single-instance = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+symphonia = { version = "0.5", features = ["flac", "pcm", "alac", "mp3", "aac", "isomp4", "ogg", "vorbis", "wav"] }
+lofty = "0.21"
+wasapi = "0.16"
+walkdir = "2"
+window-vibrancy = "0.6"
+souvlaki = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+sha1 = "0.10"
+hex = "0.4"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+parking_lot = "0.12"
+crossbeam-channel = "0.5"
+directories = "5"
+raw-window-handle = "0.6"
